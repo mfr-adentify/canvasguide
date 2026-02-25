@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Canvas Guide for Noobs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .canvas-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.2s ease;
+        }
+
+        .canvas-card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+        }
+
+        .step-number {
+            background: #3b82f6;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="p-6 border-b border-white/10 sticky top-0 bg-[#0f172a]/80 backdrop-blur-md z-50">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-layer-group text-blue-500"></i>
+                <span>Gemini<span class="text-blue-400">Canvas</span></span>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm text-gray-400">
+                <a href="#hvad-er-det" class="hover:text-white">Hvad er det?</a>
+                <a href="#hvordan-virker-det" class="hover:text-white">Hvordan virker det?</a>
+                <a href="#tips" class="hover:text-white">Pro Tips</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
+                Master <span class="gradient-text">Canvas</span> på 5 minutter
+            </h1>
+            <p class="text-xl text-gray-400 mb-10">
+                Glem kedelige chat-beskeder. Lær hvordan du bruger det interaktive vindue til at skrive, kode og skabe ting sammen med Gemini.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#hvordan-virker-det" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-semibold transition">
+                    Kom i gang nu
+                </a>
+                <a href="#hvad-er-det" class="bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-full font-semibold transition border border-white/10">
+                    Se funktionerne
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-6 space-y-32 pb-20">
+
+        <!-- Hvad er det? -->
+        <section id="hvad-er-det" class="scroll-mt-24">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Hvad er Canvas overhovedet?</h2>
+                <p class="text-gray-400">Det er ikke bare en chat. Det er din legeplads.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="canvas-card p-8 rounded-2xl">
+                    <i class="fas fa-pen-nib text-3xl text-blue-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Redigering i realtid</h3>
+                    <p class="text-gray-400">Du behøver ikke kopiere tekst frem og tilbage. Du kan rette direkte i teksten i vinduet til højre.</p>
+                </div>
+                <div class="canvas-card p-8 rounded-2xl">
+                    <i class="fas fa-code text-3xl text-purple-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Kodning & Preview</h3>
+                    <p class="text-gray-400">Når Gemini skriver kode, kan du ofte se et live preview med det samme. Det er perfekt til hjemmesider og apps.</p>
+                </div>
+                <div class="canvas-card p-8 rounded-2xl">
+                    <i class="fas fa-sync text-3xl text-green-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Iterativ proces</h3>
+                    <p class="text-gray-400">Bed Gemini om at ændre specifikke dele af indholdet uden at skulle genskabe det hele fra bunden.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hvordan virker det? -->
+        <section id="hvordan-virker-det" class="scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-8">Hvordan "trigger" man det?</h2>
+                    <ul class="space-y-6">
+                        <li class="flex gap-4">
+                            <span class="step-number shrink-0">1</span>
+                            <div>
+                                <h4 class="font-bold">Bed om noget langt</h4>
+                                <p class="text-gray-400 text-sm">Canvas åbner automatisk, når du beder om en artikel, en kode-fil eller en lang rapport (typisk over 3 linjer).</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="step-number shrink-0">2</span>
+                            <div>
+                                <h4 class="font-bold">Bed direkte om en fil</h4>
+                                <p class="text-gray-400 text-sm">Prøv at sige: "Lav en Python-fil der..." eller "Skriv et essay om..."</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="step-number shrink-0">3</span>
+                            <div>
+                                <h4 class="font-bold">Brug Preview-knappen</h4>
+                                <p class="text-gray-400 text-sm">Hvis det er kode (som HTML eller React), kan du trykke på 'Preview' for at se resultatet i stedet for rå kode.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="bg-gray-800 rounded-lg p-2 shadow-2xl border border-white/10">
+                        <div class="flex gap-1.5 mb-2 px-2">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded text-sm font-mono text-blue-300">
+                            <p class="text-gray-500">// Her ser du Canvas vinduet</p>
+                            <p class="mt-2 text-white">Det her er din kode eller tekst.</p>
+                            <p class="mt-1">Du kan ændre det herovre,</p>
+                            <p class="mt-1">mens du chatter til venstre!</p>
+                            <div class="mt-4 flex justify-end">
+                                <span class="bg-blue-600 px-3 py-1 rounded text-xs text-white">Preview</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dekoration -->
+                    <div class="absolute -z-10 -top-4 -right-4 w-full h-full bg-blue-500/20 rounded-lg blur-xl"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pro Tips -->
+        <section id="tips" class="scroll-mt-24 bg-white/5 p-10 rounded-3xl border border-white/10">
+            <h2 class="text-3xl font-bold mb-10 text-center">Noob til Pro Tips 🚀</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="flex gap-4">
+                    <div class="text-2xl mt-1">💡</div>
+                    <div>
+                        <h4 class="font-bold mb-2">Sig "Opdater filen"</h4>
+                        <p class="text-gray-400 text-sm">Du behøver ikke bede Gemini om at skrive det hele igen. Bare sig "Gør baggrunden mørkere i den her fil", og Canvas opdaterer sig selv.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="text-2xl mt-1">🖼️</div>
+                    <div>
+                        <h4 class="font-bold mb-2">Billeder er placeholders</h4>
+                        <p class="text-gray-400 text-sm">Husk at Gemini ikke kan sende rigtige .jpg filer inde i koden endnu. Brug placeholder-links eller beskrivelser.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="text-2xl mt-1">⚛️</div>
+                    <div>
+                        <h4 class="font-bold mb-2">Prøv React</h4>
+                        <p class="text-gray-400 text-sm">Bed Gemini om at lave en "React komponent". Canvas er ekstremt god til at vise interaktive UI-elementer.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="text-2xl mt-1">🧪</div>
+                    <div>
+                        <h4 class="font-bold mb-2">Matematik i LaTeX</h4>
+                        <p class="text-gray-400 text-sm">Skal du skrive en aflevering? Bed om et "LaTeX dokument", og se formlerne blive formateret perfekt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-10 border-t border-white/10 text-center text-gray-500 text-sm">
+        <p>&copy; 2025 Gemini Canvas Guide. Lavet til noobs af en AI.</p>
+    </footer>
+
+    <script>
+        // Simpel scroll animation til navigationen
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
